@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Biométrico</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>INGRESO AL CLUB</h1>
+
+        <select>
+
+            <option>Seleccione deporte</option>
+
+            <% deportes.forEach(deporte => { %>
+
+                <option value="<%= deporte.id %>">
+                    <%= deporte.nombre %>
+                </option>
+
+            <% }) %>
+
+        </select>
+
+        <input 
+            type="text" 
+            id="huella"
+            placeholder="Ingrese huella"
+        >
+
+        <button onclick="verificarHuella()">
+            INGRESAR
+        </button>
+
+        <div class="lector">
+            PONGA SU DEDO
+        </div>
+
+        <div class="resultado" id="resultado">
+
+        </div>
+
+    </div>
+
+    <script src="/js/main.js"></script>
+
+</body>
+</html>

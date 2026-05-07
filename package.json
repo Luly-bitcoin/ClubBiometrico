@@ -1,0 +1,28 @@
+{
+  "name": "clubbiometrico",
+  "version": "1.0.0",
+  "description": "Autora Lourdes Villegas",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luly-bitcoin/ClubBiometrico.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Luly-bitcoin/ClubBiometrico/issues"
+  },
+  "homepage": "https://github.com/Luly-bitcoin/ClubBiometrico#readme",
+  "dependencies": {
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

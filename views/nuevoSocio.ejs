@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo Socio</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>NUEVO SOCIO</h1>
+                <form action="/socios/nuevo" method="POST" class="formulario">
+
+                    <input type="text" name="nombre" placeholder="Nombre" required>
+
+                    <input type="text" name="apellido" placeholder="Apellido" required>
+
+                    <input type="text" name="dni" placeholder="DNI" required>
+
+                    <input type="text" name="telefono" placeholder="Teléfono">
+
+                    <input type="text" name="direccion" placeholder="Dirección">
+
+                    <input type="date" name="fecha_nacimiento" placeholder="Fecha de nacimiento" required>
+
+                    <input type="email" name="email" placeholder="Email">
+
+                    <input type="text" name="huella_codigo" placeholder="Código de huella" required>
+
+                    <label>
+                        Honorífico
+                        <input type="checkbox" name="honorifico">
+                    </label>
+
+                <h3>Deportes</h3>
+
+            <div class="deportes">
+
+                <% deportes.forEach(deporte => { %>
+
+                    <label>
+
+                        <input 
+                            type="checkbox"
+                            name="deportes"
+                            value="<%= deporte.id %>"
+                        >
+
+                        <%= deporte.nombre %>
+
+                    </label>
+
+                <% }) %>
+        
+        </div>
+        <button type="submit">
+                GUARDAR SOCIO
+            </button>
+
+        </form>
+        </div>
+    </div>
+
+</body>
+</html>
